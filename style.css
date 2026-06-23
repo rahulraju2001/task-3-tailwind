@@ -1,0 +1,7 @@
+#menu-toggle:checked + div label .hamburger {
+    display: none;
+}
+
+#menu-toggle:checked + div label .close {
+    display: inline;
+}

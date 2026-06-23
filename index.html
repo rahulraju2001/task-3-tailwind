@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechService</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-200">
+    <input type="checkbox" id="menu-toggle" class="peer hidden" />
+
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-3xl">⚙️</span>
+        <h1 class="text-2xl font-bold">Tech Service</h1>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Reviews</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <label for="menu-toggle" class="md:hidden text-3xl cursor-pointer">
+        ☰
+      </label>
+    </div>
+
+    <div class="hidden peer-checked:block md:hidden mt-4">
+      <nav class="flex flex-col bg-white rounded-lg">
+        <a href="#" class="py-3 border-b">Home</a>
+        <a href="#" class="py-3 border-b">Services</a>
+        <a href="#" class="py-3 border-b">About</a>
+        <a href="#" class="py-3 border-b">Reviews</a>
+        <a href="#" class="py-3 border-b">Contact</a>
+      </nav>
+    </div>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 py-12" id="home">
+      <div class="bg-white rounded-[30px] p-8 lg:p-12">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-4xl lg:text-5xl font-bold leading-tight">
+              No Worries,
+              <br />
+              Expert Service You Can Trust.
+            </h2>
+
+            <p class="text-gray-500 mt-5 text-lg">
+              Best Service For Your Favorite Devices.
+            </p>
+
+            <div class="flex flex-wrap gap-4 mt-8">
+              <button
+                class="bg-gray-600 text-white px-6 py-3 rounded-full hover:bg-gray-700"
+              >
+                Book Service Today
+              </button>
+
+              <button
+                class="border border-gray-600 text-gray-600 px-6 py-3 rounded-full hover:bg-sky-50"
+              >
+                Speak With Technician
+              </button>
+            </div>
+
+            <div class="flex flex-wrap gap-6 mt-8 text-gray-500 text-sm">
+              <span>⭐ 5 Star Rated</span>
+              <span>🛡 Licensed & Insured</span>
+              <span>📅 Same-Day Appointments</span>
+            </div>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=800"
+              alt="Technician"
+              class="rounded-3xl w-full h-[350px] object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="max-w-7xl mx-auto px-6 py-10" id="services">
+      <h2 class="text-4xl font-bold text-center mb-12">Our Services</h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card -->
+        <div
+          class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-lg transition"
+        >
+          <div class="text-5xl mb-5">⚙️</div>
+          <h3 class="text-xl font-semibold mb-3">Tech Repair</h3>
+          <p class="text-gray-500 mb-5">
+            Professional service for homes and offices.
+          </p>
+          <button class="bg-sky-600 text-white px-5 py-2 rounded-full">
+            Learn More
+          </button>
+        </div>
+
+        <div
+          class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-lg transition"
+        >
+          <div class="text-5xl mb-5">📦</div>
+          <h3 class="text-xl font-semibold mb-3">Tech Upgrades</h3>
+          <p class="text-gray-500 mb-5">
+            Upgrade to modern and energy-efficient devices.
+          </p>
+          <button class="bg-sky-600 text-white px-5 py-2 rounded-full">
+            Learn More
+          </button>
+        </div>
+
+        <div
+          class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-lg transition"
+        >
+          <div class="text-5xl mb-5">🛠️</div>
+          <h3 class="text-xl font-semibold mb-3">Tech Sales</h3>
+          <p class="text-gray-500 mb-5">
+            We also offer sales of popular devices.
+          </p>
+          <button class="bg-sky-600 text-white px-5 py-2 rounded-full">
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Why Choose Us -->
+    <section class="max-w-7xl mx-auto px-6 py-12" id="reviews">
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Testimonials -->
+        <div>
+          <h2 class="text-3xl font-bold mb-8">Testimonials</h2>
+
+          <div class="bg-white rounded-3xl p-8">
+            <div class="grid sm:grid-cols-3 gap-6 text-center">
+              <div>
+                <img
+                  src="https://i.pravatar.cc/100?img=32"
+                  class="w-16 h-16 rounded-full mx-auto"
+                />
+                <p class="mt-3">⭐⭐⭐⭐⭐</p>
+                <h4 class="font-semibold">Mary</h4>
+              </div>
+
+              <div>
+                <img
+                  src="https://i.pravatar.cc/100?img=12"
+                  class="w-16 h-16 rounded-full mx-auto"
+                />
+                <p class="mt-3">⭐⭐⭐⭐⭐</p>
+                <h4 class="font-semibold">David</h4>
+              </div>
+
+              <div>
+                <img
+                  src="https://i.pravatar.cc/100?img=15"
+                  class="w-16 h-16 rounded-full mx-auto"
+                />
+                <p class="mt-3">⭐⭐⭐⭐⭐</p>
+                <h4 class="font-semibold">Peter</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Why Choose -->
+        <div>
+          <h2 class="text-3xl font-bold mb-8">Why Choose Us?</h2>
+
+          <div class="space-y-5 text-lg">
+            <div>✅ Certified Technicians</div>
+            <div>💰 Transparent Pricing</div>
+            <div>⚡ Fast Response Time</div>
+            <div>📞 Reliable Support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="max-w-7xl mx-auto px-6 py-12" id="about">
+      <h2 class="text-3xl font-bold mb-12 text-center">How It Works?</h2>
+
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div
+            class="w-20 h-20 rounded-full bg-white mx-auto flex items-center justify-center text-3xl shadow"
+          >
+            📅
+          </div>
+          <h4 class="mt-4 font-medium">Book Appointment</h4>
+        </div>
+
+        <div>
+          <div
+            class="w-20 h-20 rounded-full bg-white mx-auto flex items-center justify-center text-3xl shadow"
+          >
+            💻
+          </div>
+          <h4 class="mt-4 font-medium">Device Assessment</h4>
+        </div>
+
+        <div>
+          <div
+            class="w-20 h-20 rounded-full bg-white mx-auto flex items-center justify-center text-3xl shadow"
+          >
+            🔧
+          </div>
+          <h4 class="mt-4 font-medium">Repair</h4>
+        </div>
+
+        <div>
+          <div
+            class="w-20 h-20 rounded-full bg-white mx-auto flex items-center justify-center text-3xl shadow"
+          >
+            🚚
+          </div>
+          <h4 class="mt-4 font-medium">Delivery</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-stone-800 py-16 mt-10">
+      <div class="max-w-5xl mx-auto text-center px-6">
+        <h2 class="text-4xl font-bold text-white">Ready to get started?</h2>
+
+        <button class="mt-6 bg-stone-400 text-white px-8 py-3 rounded-full">
+          Call Now: +91 70346 45689
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#dcecf8] py-10" id="contact">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid md:grid-cols-3 gap-8 text-center">
+          <div>
+            <h4 class="font-semibold mb-3">Contact Details</h4>
+            <p>+91 70346 45689</p>
+            <p>+91 70346 56799</p>
+          </div>
+
+          <div>
+            <h4 class="font-semibold mb-3">Service Areas</h4>
+            <p>Kochi</p>
+            <p>Trivandrum</p>
+          </div>
+
+          <div>
+            <h4 class="font-semibold mb-3">Working Hours</h4>
+            <p>10 AM - 5 PM</p>
+            <p>Everyday</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
